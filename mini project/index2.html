@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CAMPUS CONNECT - KIET Student Hub">
+    <title>CAMPUS CONNECT - KIET Student Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                CAMPUS <span>CONNECT</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#notes">Notes</a></li>
+                <li><a href="#lostfound">Lost & Found</a></li>
+                <li><a href="#bunk">Bunk Calculator</a></li>
+                <li><a href="#events">Events</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-badge">🎓 KIET Student Hub</div>
+
+                <h1>Your College, <span>One Platform</span></h1>
+
+                <p>
+                    Notes, Lost & Found, Attendance - All in one place
+                </p>
+
+                <a href="#notes" class="btn primary-btn">
+                    Explore Now <span>→</span>
+                </a>
+            </div>
+
+            <div class="hero-glow"></div>
+        </section>
+
+        <!-- Notes Section -->
+        <section id="notes" class="section">
+            <div class="section-heading">
+                <span class="section-tag">STUDY RESOURCES</span>
+                <h2>Notes Hub</h2>
+                <p>Find the notes you need and keep your preparation on track.</p>
+            </div>
+
+            <div class="search-wrapper">
+                <span class="search-icon">⌕</span>
+                <input
+                    type="search"
+                    id="searchNotes"
+                    placeholder="Search Java, C, DBMS..."
+                    autocomplete="off"
+                >
+            </div>
+
+            <div class="cards-grid notes-grid" id="notesContainer">
+
+                <div class="glass-card note-card" data-title="Java Programs">
+                    <div class="card-icon">☕</div>
+                    <div class="card-content">
+                        <h3>Java Programs</h3>
+                        <p>Core Java concepts, programs and practical examples.</p>
+                        <button class="btn download-btn" data-note="Java Programs">
+                            Download
+                        </button>
+                    </div>
+                </div>
+
+                <div class="glass-card note-card" data-title="C Language">
+                    <div class="card-icon">C</div>
+                    <div class="card-content">
+                        <h3>C Language</h3>
+                        <p>Programming fundamentals, syntax and important programs.</p>
+                        <button class="btn download-btn" data-note="C Language">
+                            Download
+                        </button>
+                    </div>
+                </div>
+
+                <div class="glass-card note-card" data-title="Web Development">
+                    <div class="card-icon">🌐</div>
+                    <div class="card-content">
+                        <h3>Web Development</h3>
+                        <p>HTML, CSS and JavaScript notes for modern web development.</p>
+                        <button class="btn download-btn" data-note="Web Development">
+                            Download
+                        </button>
+                    </div>
+                </div>
+
+                <div class="glass-card note-card" data-title="DBMS">
+                    <div class="card-icon">🗄️</div>
+                    <div class="card-content">
+                        <h3>DBMS</h3>
+                        <p>Database concepts, SQL queries and normalization notes.</p>
+                        <button class="btn download-btn" data-note="DBMS">
+                            Download
+                        </button>
+                    </div>
+                </div>
+
+                <div class="glass-card note-card" data-title="Python">
+                    <div class="card-icon">🐍</div>
+                    <div class="card-content">
+                        <h3>Python</h3>
+                        <p>Python fundamentals, data structures and useful programs.</p>
+                        <button class="btn download-btn" data-note="Python">
+                            Download
+                        </button>
+                    </div>
+                </div>
+
+                <div class="glass-card note-card" data-title="BCA Semester Notes">
+                    <div class="card-icon">📚</div>
+                    <div class="card-content">
+                        <h3>BCA Semester Notes</h3>
+                        <p>Important study material for BCA semester preparation.</p>
+                        <button class="btn download-btn" data-note="BCA Semester Notes">
+                            Download
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+            <p class="no-results" id="noNotes">
+                No notes found. Try another search.
+            </p>
+        </section>
+
+        <!-- Lost & Found Section -->
+        <section id="lostfound" class="section alternate-section">
+            <div class="section-heading">
+                <span class="section-tag">CAMPUS COMMUNITY</span>
+                <h2>Lost & Found</h2>
+                <p>Report lost items or help your fellow students find theirs.</p>
+            </div>
+
+            <form id="lfForm" class="glass-card lf-form">
+
+                <div class="form-group">
+                    <label for="itemName">Item Name</label>
+                    <input
+                        type="text"
+                        id="itemName"
+                        placeholder="e.g. Black Wallet"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="itemLocation">Location</label>
+                    <input
+                        type="text"
+                        id="itemLocation"
+                        placeholder="e.g. Library"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="itemContact">Contact</label>
+                    <input
+                        type="text"
+                        id="itemContact"
+                        placeholder="Phone or email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="itemType">Type</label>
+                    <select id="itemType" required>
+                        <option value="Lost">Lost</option>
+                        <option value="Found">Found</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn primary-btn">
+                    Submit Report
+                </button>
+            </form>
+
+            <div class="lf-lists">
+
+                <div class="list-column">
+                    <div class="list-header lost-header">
+                        <h3>🔴 Lost Items</h3>
+                        <span id="lostCount">0</span>
+                    </div>
+                    <div id="lostList" class="item-list">
+                        <div class="empty-state">No lost items reported yet.</div>
+                    </div>
+                </div>
+
+                <div class="list-column">
+                    <div class="list-header found-header">
+                        <h3>🟢 Found Items</h3>
+                        <span id="foundCount">0</span>
+                    </div>
+                    <div id="foundList" class="item-list">
+                        <div class="empty-state">No found items reported yet.</div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Bunk Calculator -->
+        <section id="bunk" class="section">
+            <div class="section-heading">
+                <span class="section-tag">ATTENDANCE TOOL</span>
+                <h2>Bunk Calculator</h2>
+                <p>Calculate your attendance and find out how many classes you can bunk.</p>
+            </div>
+
+            <div class="calculator glass-card">
+
+                <div class="calculator-icon">📊</div>
+
+                <div class="calculator-form">
+                    <div class="form-group">
+                        <label for="totalClasses">Total Classes</label>
+                        <input
+                            type="number"
+                            id="totalClasses"
+                            min="1"
+                            placeholder="e.g. 50"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="attendedClasses">Attended Classes</label>
+                        <input
+                            type="number"
+                            id="attendedClasses"
+                            min="0"
+                            placeholder="e.g. 40"
+                        >
+                    </div>
+
+                    <button id="calcBtn" class="btn primary-btn">
+                        Calculate Attendance
+                    </button>
+                </div>
+
+                <div id="result" class="result-box">
+                    <span class="result-icon">💡</span>
+                    <p>Enter your class details to calculate your attendance.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Events Section -->
+        <section id="events" class="section alternate-section">
+            <div class="section-heading">
+                <span class="section-tag">WHAT'S HAPPENING</span>
+                <h2>Upcoming Events</h2>
+                <p>Stay updated with important college events and dates.</p>
+            </div>
+
+            <div class="cards-grid events-grid">
+
+                <div class="glass-card event-card" data-date="2026-10-15">
+                    <div class="event-date">
+                        <span>OCT</span>
+                        <strong>15</strong>
+                    </div>
+
+                    <div class="event-info">
+                        <span class="event-label">COLLEGE EVENT</span>
+                        <h3>Tech Fest</h3>
+                        <p>Showcase your skills, ideas and innovative projects.</p>
+                        <div class="countdown">
+                            <span class="days-left">--</span> days left
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card event-card" data-date="2026-09-10">
+                    <div class="event-date">
+                        <span>SEP</span>
+                        <strong>10</strong>
+                    </div>
+
+                    <div class="event-info">
+                        <span class="event-label">ACADEMICS</span>
+                        <h3>Mid Sem Exam</h3>
+                        <p>Prepare well and give your best in the upcoming exams.</p>
+                        <div class="countdown">
+                            <span class="days-left">--</span> days left
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card event-card" data-date="2026-11-05">
+                    <div class="event-date">
+                        <span>NOV</span>
+                        <strong>05</strong>
+                    </div>
+
+                    <div class="event-info">
+                        <span class="event-label">SPORTS</span>
+                        <h3>Sports Day</h3>
+                        <p>Compete, participate and make unforgettable memories.</p>
+                        <div class="countdown">
+                            <span class="days-left">--</span> days left
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="logo">
+                CAMPUS <span>CONNECT</span>
+            </div>
+
+            <p>Made with ❤️ by Aditya | BCA Student</p>
+
+            <p class="footer-copy">
+                © 2026 CAMPUS CONNECT. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
